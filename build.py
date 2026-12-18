@@ -283,8 +283,6 @@ def form_devis(produit=None):
 <label class="hp" aria-hidden="true">Ne pas remplir<input type="text" name="site_web" tabindex="-1" autocomplete="off"></label>
 <label>Besoin<select name="besoin" required>{options(prods)}</select></label>
 <label>Quantité<input type="number" name="quantite" min="1" placeholder="ex. 200" required></label>
-<label>Site le plus proche<select name="site">{options([s['ville'] for s in SITES])}</select></label>
-<label>Livraison ou enlèvement<select name="livraison"><option>Livraison</option><option>Enlèvement sur votre site</option><option>Je viens chercher</option></select></label>
 <label>Société<input type="text" name="societe" autocomplete="organization"></label>
 <label>Nom<input type="text" name="nom" autocomplete="name" required></label>
 <label>Email<input type="email" name="email" autocomplete="email" required></label>
