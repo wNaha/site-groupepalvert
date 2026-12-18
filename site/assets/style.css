@@ -40,7 +40,7 @@ main .hero p,main .pagelead p,main .cta p{color:#e0eae4}
 .reference-hero-picture{position:absolute;inset:0 0 0 39%;z-index:-3}
 .reference-hero-picture img{width:100%;height:100%;object-fit:cover;object-position:center center}
 .reference-hero-shape{position:absolute;z-index:-2;inset:0;background:#0d3829;clip-path:polygon(0 0,48% 0,39% 100%,0 100%);overflow:hidden}
-.reference-hero-shape::before{content:"";position:absolute;top:-105px;left:15.5%;width:clamp(340px,31.9vw,490px);aspect-ratio:1;border:31px solid rgba(180,216,90,.18);border-radius:50%}
+.reference-hero-shape::before{content:"";position:absolute;top:-105px;left:15.5%;width:clamp(340px,31.9vw,490px);aspect-ratio:1;border:34px solid rgba(181,214,92,.34);border-radius:50%}
 .reference-hero-shape::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d3829 5%,rgba(13,56,41,.99) 24%,rgba(13,56,41,.3) 38%,transparent 48%)}
 .reference-hero-copy{width:46%;max-width:728px;padding:28px 0 33px clamp(36px,5.25vw,81px)}
 .reference-hero-copy .eyebrow{font-size:clamp(1rem,1.46vw,1.35rem);font-weight:500;letter-spacing:.045em;margin-bottom:13px;color:#fff}
@@ -142,3 +142,9 @@ h1,h2,h3,h4,.reference-service-label h3,.btn{font-family:Manrope,Inter,Arial,san
 .step strong{display:block;font-family:Manrope,Inter,sans-serif;color:var(--forest);margin-bottom:4px}
 .step span{color:var(--muted);font-size:.93rem}
 .reference-hero-desc{max-width:490px}
+.service-arrow,.btn>span[aria-hidden="true"]{font-size:0!important;display:inline-grid;place-items:center}
+.service-arrow::before,.btn>span[aria-hidden="true"]::before{content:"";width:20px;height:20px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h15M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h15M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat}
+.service-arrow::before{width:22px;height:22px}
+.reference-hero-shape::after{background:linear-gradient(90deg,#0d3829 5%,rgba(13,56,41,.85) 24%,rgba(13,56,41,.15) 38%,transparent 48%)}
+@media (min-width:901px){.reference-hero-shape::before{left:calc(42% - 1035px);top:calc(50% - 520px);width:1040px;border:28px solid rgba(118,168,58,.45);z-index:1}}
+@media (min-width:901px) and (max-width:1300px){.reference-hero-copy{width:42%}}
