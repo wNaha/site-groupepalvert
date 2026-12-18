@@ -18,14 +18,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Générer le site de prévisualisation
-        run: python3 build.py
-        env:
-          BASE: /${{ github.event.repository.name }}
-          PREVIEW: "1"
+      - name: Préparer la prévisualisation (non indexée)
+        run: |
+          cp -r site public
+          find public -name '*.html' -exec sed -i 's|<head>|<head><meta name="robots" content="noindex, nofollow">|' {} +
+          printf 'User-agent: *\nDisallow: /\n' > public/robots.txt
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
