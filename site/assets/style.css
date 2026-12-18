@@ -148,3 +148,21 @@ h1,h2,h3,h4,.reference-service-label h3,.btn{font-family:Manrope,Inter,Arial,san
 .reference-hero-shape::after{background:linear-gradient(90deg,#0d3829 5%,rgba(13,56,41,.85) 24%,rgba(13,56,41,.15) 38%,transparent 48%)}
 @media (min-width:901px){.reference-hero-shape::before{left:calc(42% - 1035px);top:calc(50% - 520px);width:1040px;border:28px solid rgba(118,168,58,.45);z-index:1}}
 @media (min-width:901px) and (max-width:1300px){.reference-hero-copy{width:42%}}
+
+.sr-title{position:absolute;left:-9999px}
+.family-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:22px}
+.family-tile{display:flex;flex-direction:column;gap:4px;text-align:left;background:white;border:1px solid var(--line);border-radius:var(--radius);padding:16px;cursor:pointer;font:inherit;color:var(--ink);transition:border-color .15s,box-shadow .15s}
+.family-tile strong{font-family:Manrope,Inter,sans-serif;color:var(--forest);font-size:1.02rem;line-height:1.2}
+.family-tile span{color:var(--muted);font-size:.86rem;line-height:1.4}
+.family-tile em{font-style:normal;font-weight:700;font-size:.8rem;color:#4d7a2b;margin-top:auto;padding-top:6px}
+.family-tile:hover{border-color:var(--forest)}
+.family-tile[aria-pressed="true"]{border-color:var(--forest);box-shadow:inset 0 0 0 2px var(--forest);background:#f1f6ec}
+.filterbar--5{grid-template-columns:2fr repeat(4,1fr) auto!important}
+@media (max-width:1000px){.filterbar--5{grid-template-columns:1fr 1fr!important}.filterbar--5 .searchfield{grid-column:1/-1}}
+.specs-mini{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin:10px 0 4px;padding:10px 0 0;border-top:1px solid var(--line);font-size:.85rem}
+.specs-mini div{display:flex;flex-direction:column}
+.specs-mini dt{color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.05em}
+.specs-mini dd{margin:0;font-weight:700;color:var(--ink)}
+.small-btn{min-height:38px;padding:8px 14px;font-size:.85rem}
+.table-scroll{overflow-x:auto}
+.reference-hero-copy .reference-hero-desc{max-width:470px}
