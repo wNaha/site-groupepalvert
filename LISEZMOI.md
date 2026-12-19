@@ -44,3 +44,7 @@ Validation syntaxique du JavaScript, parsing HTML, vérification exhaustive des 
 - Ajoutés : balises canonical et Open Graph, données structurées Organization et LocalBusiness (fiches des 2 sites), `sitemap.xml`, `robots.txt`.
 - Page Services : cartes avec description et action propre à chaque besoin. Accueil : secteurs clients et « Comment ça marche ».
 - Schéma « Une palette, plusieurs vies » redessiné sans chevauchement.
+
+## Version de référence (19 décembre 2026)
+`reference/Groupe_Palvert_site_optimise.html` est la version de référence fournie par Alex : un fichier unique (39 pages, navigation en `#/page/`).
+C'est elle que publie la prévisualisation GitHub Pages. Le dossier `site/` (pages séparées) est l'ancienne version, à régénérer depuis la référence avant la mise en ligne définitive pour le référencement.

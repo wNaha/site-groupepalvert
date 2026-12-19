@@ -20,7 +20,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Préparer la prévisualisation (non indexée)
         run: |
-          cp -r site public
+          if [ -f reference/Groupe_Palvert_site_optimise.html ]; then
+            mkdir -p public && cp reference/Groupe_Palvert_site_optimise.html public/index.html && touch public/.nojekyll
+          else
+            cp -r site public
+          fi
           find public -name '*.html' -exec sed -i 's|<head>|<head><meta name="robots" content="noindex, nofollow">|' {} +
           printf 'User-agent: *\nDisallow: /\n' > public/robots.txt
       - uses: actions/configure-pages@v5
